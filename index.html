@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="ru" data-palette="lavender" data-style="minimal">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Lav Anda — цветочный салон до 01:00 · Мирный, Академика Северина, 7/1</title>
+<meta name="description" content="Lav Anda — цветочный салон в Мирном. Работаем до 01:00! Нестандартные букеты, доставка, шары, свечи, орхидеи. ☎ +7 (903) 223-10-05">
+<meta name="theme-color" content="#F5F3FF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--fd:'Cormorant Garamond',serif;--fb:'Montserrat',sans-serif}
+:root,:root[data-palette="lavender"]{--bg:#F5F3FF;--bg2:#EDE9FE;--card:#FFFFFF;--ink:#1E1B4B;--mut:#6B7280;--line:rgba(30,27,75,.1);--soft:rgba(139,92,246,.08);--acc:#8B5CF6;--acc2:#A78BFA;--onacc:#FFFFFF;--glow:rgba(139,92,246,.2);--sh:rgba(0,0,0,.08);--night:#312E81;color-scheme:light}
+:root[data-palette="night"]{--bg:#0F172A;--bg2:#1E293B;--card:#1E293B;--ink:#F8FAFC;--mut:#94A3B8;--line:rgba(248,250,252,.1);--soft:rgba(139,92,246,.15);--acc:#A78BFA;--acc2:#C4B5FD;--onacc:#0F172A;--glow:rgba(167,139,250,.3);--sh:rgba(0,0,0,.3);--night:#312E81;color-scheme:dark}
+:root[data-palette="rose"]{--bg:#FFF1F2;--bg2:#FFE4E6;--card:#FFFFFF;--ink:#4C0519;--mut:#9F1239;--line:rgba(76,5,25,.1);--soft:rgba(244,63,94,.08);--acc:#F43F5E;--acc2:#FB7185;--onacc:#FFFFFF;--glow:rgba(244,63,94,.2);--sh:rgba(0,0,0,.08);--night:#881337;color-scheme:light}
+:root[data-palette="sage"]{--bg:#F0FDF4;--bg2:#DCFCE7;--card:#FFFFFF;--ink:#052E16;--mut:#166534;--line:rgba(5,46,22,.1);--soft:rgba(34,197,94,.08);--acc:#22C55E;--acc2:#4ADE80;--onacc:#FFFFFF;--glow:rgba(34,197,94,.2);--sh:rgba(0,0,0,.08);--night:#14532D;color-scheme:light}
+:root,:root[data-style="minimal"]{--ff:'Montserrat',sans-serif;--fh:'Cormorant Garamond',serif;--r:12px;--br:8px;--shadow:0 4px 20px -8px var(--sh)}
+:root[data-style="romantic"]{--ff:'Montserrat',sans-serif;--fh:'Playfair Display',serif;--r:24px;--br:16px;--shadow:0 8px 32px -12px var(--sh)}
+:root[data-style="modern"]{--ff:'Montserrat',sans-serif;--fh:'Montserrat',sans-serif;--r:4px;--br:4px;--shadow:0 2px 12px -4px var(--sh)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--ff);background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
+::selection{background:var(--acc);color:var(--onacc)}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--fh);font-weight:700;line-height:1.2}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:var(--br);font-weight:600;font-size:14px;transition:all .2s;border:none}
+.btn-primary{background:var(--acc);color:var(--onacc);box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 24px -8px var(--glow)}
+.btn-secondary{border:2px solid var(--line);color:var(--ink);background:var(--card)}
+.btn-secondary:hover{border-color:var(--acc);color:var(--acc)}
+.btn-danger{background:#EF4444;color:#fff}
+.btn-danger:hover{background:#DC2626}
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:24px}
+.section{padding:80px 0}
+.section-title{font-size:clamp(32px,5vw,48px);margin-bottom:16px;text-align:center}
+.section-subtitle{color:var(--mut);text-align:center;max-width:600px;margin:0 auto 48px}
+.header{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg) 95%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:16px 0}
+.header .w{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:12px;font-family:var(--fh);font-size:24px;font-weight:700}
+.logo-icon{width:40px;height:40px;background:var(--acc);border-radius:50%;display:grid;place-items:center;color:var(--onacc);font-size:20px}
+.nav{display:flex;gap:24px;align-items:center}
+.nav a{font-size:14px;font-weight:500;color:var(--mut);transition:color .2s}
+.nav a:hover{color:var(--acc)}
+.phone{font-weight:700;font-size:16px;color:var(--ink)}
+.burger{display:none;width:40px;height:40px;border:1px solid var(--line);border-radius:var(--br);place-items:center;background:var(--card)}
+.mobile-menu{position:fixed;top:0;left:0;right:0;bottom:0;background:var(--bg);z-index:99;display:flex;flex-direction:column;padding:80px 24px 24px;opacity:0;visibility:hidden;transition:all .3s}
+.mobile-menu.open{opacity:1;visibility:visible}
+.mobile-menu a{font-size:24px;font-family:var(--fh);padding:16px 0;border-bottom:1px solid var(--line);color:var(--ink)}
+.mobile-menu .close{position:absolute;top:20px;right:20px;width:40px;height:40px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;background:var(--card)}
+.hero{padding:100px 0 80px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-50%;right:-20%;width:600px;height:600px;background:radial-gradient(circle,var(--glow) 0%,transparent 70%);pointer-events:none}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative}
+.hero-content h1{font-size:clamp(40px,6vw,64px);margin-bottom:24px}
+.hero-content h1 span{color:var(--acc);font-style:italic}
+.hero-content p{font-size:18px;color:var(--mut);margin-bottom:32px;max-width:500px}
+.hero-badges{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:32px}
+.badge{padding:8px 16px;border-radius:999px;background:var(--soft);color:var(--acc);font-size:13px;font-weight:600;display:flex;align-items:center;gap:6px}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap}
+.hero-visual{position:relative;aspect-ratio:1;max-width:500px;margin:0 auto}
+.hero-circle{position:absolute;inset:0;border-radius:50%;background:linear-gradient(135deg,var(--acc2),var(--acc));opacity:.1;animation:pulse 4s ease-in-out infinite}
+.hero-flower{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:120px;animation:float 6s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:.1}50%{transform:scale(1.05);opacity:.15}}
+@keyframes float{0%,100%{transform:translate(-50%,-50%) rotate(0deg)}50%{transform:translate(-50%,-55%) rotate(5deg)}}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.feature{padding:32px;text-align:center;transition:transform .3s}
+.feature:hover{transform:translateY(-4px)}
+.feature-icon{width:64px;height:64px;margin:0 auto 20px;background:var(--soft);border-radius:50%;display:grid;place-items:center;font-size:28px}
+.feature h3{font-size:20px;margin-bottom:12px}
+.feature p{color:var(--mut);font-size:14px}
+.catalog{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px}
+.product{overflow:hidden;transition:transform .3s;cursor:pointer}
+.product:hover{transform:translateY(-4px)}
+.product-img{aspect-ratio:1;background:linear-gradient(135deg,var(--bg2),var(--soft));display:grid;place-items:center;font-size:80px;position:relative}
+.product-badge{position:absolute;top:12px;right:12px;background:var(--acc);color:var(--onacc);padding:6px 12px;border-radius:999px;font-size:11px;font-weight:700}
+.product-info{padding:20px}
+.product-name{font-family:var(--fh);font-size:20px;font-weight:600;margin-bottom:8px}
+.product-price{font-size:18px;font-weight:700;color:var(--acc);margin-bottom:12px}
+.product-btn{width:100%;padding:10px;background:var(--soft);color:var(--acc);border-radius:var(--br);font-weight:600;font-size:13px;transition:all .2s}
+.product-btn:hover{background:var(--acc);color:var(--onacc)}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.review{padding:28px}
+.review-stars{color:var(--acc);font-size:18px;margin-bottom:12px}
+.review-text{font-size:15px;margin-bottom:16px;font-style:italic}
+.review-author{font-weight:600;font-size:14px}
+.review-date{color:var(--mut);font-size:12px}
+.night-banner{background:linear-gradient(135deg,var(--night),var(--acc));color:var(--onacc);padding:60px 0;text-align:center;position:relative;overflow:hidden}
+.night-banner::before{content:"🌙";position:absolute;top:20px;right:40px;font-size:80px;opacity:.2;animation:float 8s ease-in-out infinite}
+.night-banner h2{font-size:clamp(28px,4vw,40px);margin-bottom:16px}
+.night-banner p{font-size:18px;opacity:.9;max-width:600px;margin:0 auto}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.contact-info{display:flex;flex-direction:column;gap:24px}
+.contact-item{display:flex;gap:16px;align-items:flex-start}
+.contact-icon{width:48px;height:48px;background:var(--soft);border-radius:50%;display:grid;place-items:center;font-size:20px;flex-shrink:0}
+.contact-item h4{font-size:14px;color:var(--mut);margin-bottom:4px;text-transform:uppercase;letter-spacing:.5px}
+.contact-item p{font-size:16px;font-weight:600}
+.contact-item a{color:var(--acc)}
+.map{aspect-ratio:1;border-radius:var(--r);overflow:hidden;background:var(--bg2);min-height:400px}
+.form{max-width:500px;margin:48px auto 0}
+.form-group{margin-bottom:16px}
+.form-group label{display:block;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;color:var(--mut);margin-bottom:6px}
+.form-group input,.form-group textarea,.form-group select{width:100%;padding:12px 16px;border:2px solid var(--line);border-radius:var(--br);background:var(--card);color:var(--ink);font-family:var(--ff);font-size:14px;transition:border-color .2s}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{outline:none;border-color:var(--acc)}
+.form-group textarea{resize:vertical;min-height:100px}
+.footer{background:var(--bg2);padding:40px 0 24px;border-top:1px solid var(--line)}
+.footer .w{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px}
+.footer p{color:var(--mut);font-size:14px}
+.footer .admin-link{color:var(--mut);font-size:12px;opacity:.5;transition:opacity .2s}
+.footer .admin-link:hover{opacity:1;color:var(--acc)}
+.style-switcher{position:fixed;right:20px;bottom:20px;z-index:90;display:flex;flex-direction:column;gap:12px}
+.style-btn{width:52px;height:52px;border-radius:50%;background:var(--card);border:2px solid var(--line);box-shadow:var(--shadow);display:grid;place-items:center;transition:all .2s}
+.style-btn:hover{transform:scale(1.1);border-color:var(--acc)}
+.style-btn.primary{background:var(--acc);border-color:var(--acc)}
+.style-btn.primary svg{stroke:var(--onacc)}
+.style-panel{position:fixed;right:20px;bottom:84px;width:320px;max-width:calc(100vw - 40px);background:var(--card);border-radius:var(--r);box-shadow:0 12px 40px -12px var(--sh);padding:24px;z-index:91;opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s}
+.style-panel.open{opacity:1;visibility:visible;transform:none}
+.style-panel h4{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--mut);margin-bottom:12px}
+.palette-options,.style-options{display:grid;gap:8px;margin-bottom:20px}
+.palette-option,.style-option{display:flex;align-items:center;gap:12px;padding:12px;border:2px solid var(--line);border-radius:var(--br);cursor:pointer;transition:all .2s}
+.palette-option:hover,.style-option:hover{border-color:var(--acc2)}
+.palette-option.active,.style-option.active{border-color:var(--acc);background:var(--soft)}
+.palette-colors{display:flex;gap:4px}
+.palette-colors span{width:20px;height:20px;border-radius:50%;border:2px solid var(--card);box-shadow:0 0 0 1px var(--line)}
+.palette-name,.style-name{font-weight:600;font-size:14px}
+.palette-desc,.style-desc{font-size:12px;color:var(--mut)}
+.fade-in{opacity:0;transform:translateY(20px);transition:opacity .6s,transform .6s}
+.fade-in.visible{opacity:1;transform:none}
+/* Admin Modal */
+.admin-modal{position:fixed;inset:0;background:rgba(0,0,0,.6);backdrop-filter:blur(4px);z-index:200;display:grid;place-items:center;opacity:0;visibility:hidden;transition:all .3s}
+.admin-modal.open{opacity:1;visibility:visible}
+.admin-modal-content{background:var(--card);border-radius:var(--r);padding:32px;max-width:500px;width:90%;max-height:90vh;overflow-y:auto;position:relative}
+.admin-modal-content h3{font-family:var(--fh);font-size:28px;margin-bottom:24px}
+.admin-close{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;background:var(--card)}
+.admin-close:hover{border-color:var(--acc);color:var(--acc)}
+.admin-tabs{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.admin-tab{padding:10px 16px;border-radius:var(--br);background:var(--soft);color:var(--mut);font-weight:600;font-size:13px;transition:all .2s}
+.admin-tab.active{background:var(--acc);color:var(--onacc)}
+.admin-section{display:none}
+.admin-section.active{display:block}
+.admin-field{margin-bottom:16px}
+.admin-field label{display:block;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;color:var(--mut);margin-bottom:6px}
+.admin-field input,.admin-field textarea,.admin-field select{width:100%;padding:10px 14px;border:2px solid var(--line);border-radius:var(--br);background:var(--bg);color:var(--ink);font-family:var(--ff);font-size:14px}
+.admin-field input:focus,.admin-field textarea:focus{outline:none;border-color:var(--acc)}
+.admin-field textarea{resize:vertical;min-height:80px}
+.admin-list{display:grid;gap:12px;margin-bottom:16px}
+.admin-item{display:flex;gap:12px;align-items:center;padding:12px;background:var(--bg);border-radius:var(--br)}
+.admin-item-icon{font-size:32px}
+.admin-item-info{flex:1}
+.admin-item-name{font-weight:600;font-size:14px}
+.admin-item-price{color:var(--acc);font-weight:700;font-size:13px}
+.admin-item-actions{display:flex;gap:6px}
+.admin-item-btn{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;background:var(--card);transition:all .2s}
+.admin-item-btn:hover{border-color:var(--acc);color:var(--acc)}
+.admin-item-btn.delete:hover{border-color:#EF4444;color:#EF4444}
+.admin-orders{display:grid;gap:12px}
+.admin-order{padding:16px;background:var(--bg);border-radius:var(--br);border-left:4px solid var(--acc)}
+.admin-order-header{display:flex;justify-content:space-between;margin-bottom:8px;flex-wrap:wrap;gap:8px}
+.admin-order-name{font-weight:700;font-size:15px}
+.admin-order-date{color:var(--mut);font-size:12px}
+.admin-order-body{font-size:13px;color:var(--mut);line-height:1.6}
+.admin-order-body strong{color:var(--ink)}
+.admin-empty{text-align:center;padding:40px;color:var(--mut)}
+@media (max-width:768px){
+.hero .w{grid-template-columns:1fr}
+.contact-grid{grid-template-columns:1fr}
+.nav{display:none}
+.burger{display:grid}
+.section{padding:60px 0}
+.hero{padding:60px 0}
+.style-panel{right:10px;left:10px;width:auto;bottom:80px}
+}
+</style>
+</head>
+<body>
+<header class="header">
+<div class="w">
+<a href="#" class="logo"><span class="logo-icon">🌸</span>Lav Anda</a>
+<nav class="nav">
+<a href="#features">Преимущества</a>
+<a href="#catalog">Каталог</a>
+<a href="#reviews">Отзывы</a>
+<a href="#contact">Контакты</a>
+</nav>
+<a href="tel:+79032231005" class="phone">+7 (903) 223-10-05</a>
+<button class="burger" id="burgerBtn" aria-label="Открыть меню">☰</button>
+</div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+<button class="close" id="closeMenu" aria-label="Закрыть меню">✕</button>
+<a href="#features">Преимущества</a>
+<a href="#catalog">Каталог</a>
+<a href="#reviews">Отзывы</a>
+<a href="#contact">Контакты</a>
+<a href="tel:+79032231005" class="btn btn-primary" style="margin-top:24px;text-align:center">Позвонить</a>
+</div>
+
+<section class="hero">
+<div class="w">
+<div class="hero-content">
+<h1>Цветы <span>до глубокой ночи</span></h1>
+<p>Единственный цветочный салон в Мирном, который работает до 01:00. Нестандартные букеты, быстрая доставка, свежие цветы каждый день.</p>
+<div class="hero-badges">
+<span class="badge">🌙 До 01:00</span>
+<span class="badge">⭐ 4.9 рейтинг</span>
+<span class="badge">🚚 Доставка</span>
+<span class="badge">💜 Нестандартные заказы</span>
+</div>
+<div class="hero-cta">
+<a href="#catalog" class="btn btn-primary">Смотреть каталог</a>
+<a href="tel:+79032231005" class="btn btn-secondary">Позвонить</a>
+</div>
+</div>
+<div class="hero-visual">
+<div class="hero-circle"></div>
+<div class="hero-flower">💐</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="features">
+<div class="w">
+<h2 class="section-title">Почему выбирают нас</h2>
+<p class="section-subtitle">Мы не просто продаём цветы — мы создаём настроение в любое время дня и ночи</p>
+<div class="features">
+<div class="card feature fade-in">
+<div class="feature-icon">🌙</div>
+<h3>Работаем до 01:00</h3>
+<p>Забыли про дату? Вернулись поздно? Мы открыты до глубокой ночи — приезжайте в любое время.</p>
+</div>
+<div class="card feature fade-in">
+<div class="feature-icon">💜</div>
+<h3>Нестандартные букеты</h3>
+<p>Букет на бутылке, композиция в шляпной коробке, авторский дизайн — берёмся за любые идеи.</p>
+</div>
+<div class="card feature fade-in">
+<div class="feature-icon">🚚</div>
+<h3>Быстрая доставка</h3>
+<p>Привезём свежий букет в течение часа. Точно в срок, как обещали.</p>
+</div>
+<div class="card feature fade-in">
+<div class="feature-icon">🌸</div>
+<h3>Всегда свежие цветы</h3>
+<p>Поставки каждый день. Цветы стоят долго — это отмечают все наши клиенты.</p>
+</div>
+<div class="card feature fade-in">
+<div class="feature-icon">🎈</div>
+<h3>Шары и свечи</h3>
+<p>Огромный выбор воздушных шаров и декоративных свечей для любого праздника.</p>
+</div>
+<div class="card feature fade-in">
+<div class="feature-icon">🪴</div>
+<h3>Комнатные растения</h3>
+<p>Орхидеи, фиалки, суккуленты — живые подарки, которые будут радовать долго.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="night-banner">
+<div class="w">
+<h2>Ночная доставка цветов</h2>
+<p>Нужны цветы поздно вечером или ранним утром? Мы работаем до 01:00 и доставляем даже в нестандартное время. Звоните — договоримся!</p>
+</div>
+</section>
+
+<section class="section" id="catalog">
+<div class="w">
+<h2 class="section-title">Наши букеты</h2>
+<p class="section-subtitle">Каждый букет собирается с душой. Вот некоторые из наших работ</p>
+<div class="catalog" id="catalogGrid"></div>
+</div>
+</section>
+
+<section class="section" id="reviews" style="background:var(--bg2)">
+<div class="w">
+<h2 class="section-title">Отзывы клиентов</h2>
+<p class="section-subtitle">Нам доверяют — и мы ценим каждое слово</p>
+<div class="reviews">
+<div class="card review fade-in">
+<div class="review-stars">★★★★★</div>
+<p class="review-text">"Очень благодарна персоналу! Мне нужен был необычный букет на бутылке. Не каждый салон готов был связаться с необычным заказом. А в Лаванде девочки взялись, хотя ни разу не делали. Все было вовремя и очень аккуратно!"</p>
+<div class="review-author">Гюзель А.</div>
+<div class="review-date">16 ноября</div>
+</div>
+<div class="card review fade-in">
+<div class="review-stars">★★★★★</div>
+<p class="review-text">"Отличный цветочный магазин! Покупаю здесь регулярно — цветы всегда свежие и стоят очень долго. Цветы в горшках тоже классные, покупала орхидею. Отдельное спасибо за огромный выбор шаров и свечей."</p>
+<div class="review-author">Анастасия Т.</div>
+<div class="review-date">28 августа</div>
+</div>
+<div class="card review fade-in">
+<div class="review-stars">★★★★★</div>
+<p class="review-text">"Очень довольна! Заказ доставили невероятно быстро, а букеты собрали просто прекрасно — свежо, аккуратно и очень красиво. Спасибо за качественную работу!"</p>
+<div class="review-author">Mary Go</div>
+<div class="review-date">29 сентября</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="contact">
+<div class="w">
+<h2 class="section-title">Контакты</h2>
+<p class="section-subtitle">Приезжайте или звоните — мы всегда на связи</p>
+<div class="contact-grid">
+<div class="contact-info">
+<div class="contact-item fade-in">
+<div class="contact-icon">📍</div>
+<div>
+<h4>Адрес</h4>
+<p id="contactAddress">п.г.т. Мирный, ул. Академика Северина, 7/1</p>
+</div>
+</div>
+<div class="contact-item fade-in">
+<div class="contact-icon">📞</div>
+<div>
+<h4>Телефон</h4>
+<p><a href="tel:+79032231005" id="contactPhone">+7 (903) 223-10-05</a></p>
+</div>
+</div>
+<div class="contact-item fade-in">
+<div class="contact-icon">🕐</div>
+<div>
+<h4>График работы</h4>
+<p id="contactHours">Ежедневно до 01:00 ночи</p>
+</div>
+</div>
+<div class="contact-item fade-in">
+<div class="contact-icon">⭐</div>
+<div>
+<h4>Рейтинг</h4>
+<p>4.9 на Яндекс Картах (32 оценки)</p>
+</div>
+</div>
+<a href="https://yandex.ru/maps/?rtext=~55.622705,37.946384&rtt=auto" target="_blank" class="btn btn-primary" style="align-self:flex-start">Построить маршрут</a>
+</div>
+<div class="map fade-in">
+<iframe src="https://yandex.ru/map-widget/v1/?ll=37.946384%2C55.622705&z=16&pt=37.946384,55.622705,pm2rdm" width="100%" height="100%" frameborder="0" loading="lazy" title="Lav Anda на карте"></iframe>
+</div>
+</div>
+<div class="form card fade-in">
+<h3 style="text-align:center;margin-bottom:24px;font-family:var(--fh);font-size:28px">Оставить заявку</h3>
+<form id="orderForm">
+<div class="form-group">
+<label for="name">Ваше имя</label>
+<input type="text" id="name" required>
+</div>
+<div class="form-group">
+<label for="phone">Телефон</label>
+<input type="tel" id="phone" required placeholder="+7 (___) ___-__-__">
+</div>
+<div class="form-group">
+<label for="product">Что хотите заказать</label>
+<select id="product">
+<option value="">Выберите из каталога</option>
+</select>
+</div>
+<div class="form-group">
+<label for="message">Комментарий</label>
+<textarea id="message" placeholder="Опишите ваши пожелания..."></textarea>
+</div>
+<button type="submit" class="btn btn-primary" style="width:100%">Отправить заявку</button>
+<p style="text-align:center;margin-top:12px;font-size:12px;color:var(--mut)">Демо: заявка сохраняется в админке</p>
+</form>
+</div>
+</div>
+</section>
+
+<footer class="footer">
+<div class="w">
+<p>© 2026 Lav Anda. Цветочный салон в Мирном.</p>
+<p>Сделано с 💜 для вашего бизнеса</p>
+<a href="#admin" class="admin-link" id="adminLink">Админ</a>
+</div>
+</footer>
+
+<div class="style-switcher">
+<button class="style-btn primary" id="styleToggle" aria-label="Настройки стиля">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+</button>
+</div>
+
+<div class="style-panel" id="stylePanel">
+<h4>Палитра сайта</h4>
+<div class="palette-options">
+<div class="palette-option active" data-palette="lavender">
+<div class="palette-colors"><span style="background:#F5F3FF"></span><span style="background:#8B5CF6"></span><span style="background:#1E1B4B"></span></div>
+<div><div class="palette-name">Лавандовая</div><div class="palette-desc">Нежный фиолетовый</div></div>
+</div>
+<div class="palette-option" data-palette="night">
+<div class="palette-colors"><span style="background:#0F172A"></span><span style="background:#A78BFA"></span><span style="background:#F8FAFC"></span></div>
+<div><div class="palette-name">Ночная</div><div class="palette-desc">Тёмная с акцентом</div></div>
+</div>
+<div class="palette-option" data-palette="rose">
+<div class="palette-colors"><span style="background:#FFF1F2"></span><span style="background:#F43F5E"></span><span style="background:#4C0519"></span></div>
+<div><div class="palette-name">Розовая</div><div class="palette-desc">Тёплая и романтичная</div></div>
+</div>
+<div class="palette-option" data-palette="sage">
+<div class="palette-colors"><span style="background:#F0FDF4"></span><span style="background:#22C55E"></span><span style="background:#052E16"></span></div>
+<div><div class="palette-name">Шалфей</div><div class="palette-desc">Свежая и натуральная</div></div>
+</div>
+</div>
+<h4>Стиль оформления</h4>
+<div class="style-options">
+<div class="style-option active" data-style="minimal">
+<div><div class="style-name">Минимализм</div><div class="style-desc">Чистый и лаконичный</div></div>
+</div>
+<div class="style-option" data-style="romantic">
+<div><div class="style-name">Романтика</div><div class="style-desc">Мягкий и округлый</div></div>
+</div>
+<div class="style-option" data-style="modern">
+<div><div class="style-name">Модерн</div><div class="style-desc">Геометричный и строгий</div></div>
+</div>
+</div>
+</div>
+
+<!-- Admin Modal -->
+<div class="admin-modal" id="adminModal">
+<div class="admin-modal-content">
+<button class="admin-close" id="adminClose" aria-label="Закрыть">✕</button>
+<div id="adminLogin">
+<h3>🔐 Вход в админку</h3>
+<div class="admin-field">
+<label>Пароль</label>
+<input type="password" id="adminPass" placeholder="Введите пароль">
+</div>
+<button class="btn btn-primary" id="adminLoginBtn" style="width:100%">Войти</button>
+<p style="text-align:center;margin-top:16px;font-size:12px;color:var(--mut)">Демо-пароль: <b>lavanda2026</b></p>
+</div>
+<div id="adminPanel" style="display:none">
+<h3>⚙️ Панель управления</h3>
+<div class="admin-tabs">
+<button class="admin-tab active" data-tab="content">Контент</button>
+<button class="admin-tab" data-tab="catalog">Каталог</button>
+<button class="admin-tab" data-tab="orders">Заявки</button>
+<button class="admin-tab" data-tab="backup">Бэкап</button>
+</div>
+<div class="admin-section active" id="tab-content">
+<h4 style="margin-bottom:16px">Редактирование контента</h4>
+<div class="admin-field">
+<label>Заголовок главной (выделенное слово)</label>
+<input type="text" id="adminTitle" value="до глубокой ночи">
+</div>
+<div class="admin-field">
+<label>Описание под заголовком</label>
+<textarea id="adminDesc">Единственный цветочный салон в Мирном, который работает до 01:00. Нестандартные букеты, быстрая доставка, свежие цветы каждый день.</textarea>
+</div>
+<div class="admin-field">
+<label>Телефон</label>
+<input type="text" id="adminPhone" value="+7 (903) 223-10-05">
+</div>
+<div class="admin-field">
+<label>Адрес</label>
+<input type="text" id="adminAddress" value="п.г.т. Мирный, ул. Академика Северина, 7/1">
+</div>
+<div class="admin-field">
+<label>График работы</label>
+<input type="text" id="adminHours" value="Ежедневно до 01:00 ночи">
+</div>
+<button class="btn btn-primary" id="saveContent" style="width:100%">Сохранить контент</button>
+</div>
+<div class="admin-section" id="tab-catalog">
+<h4 style="margin-bottom:16px">Управление каталогом</h4>
+<div class="admin-list" id="adminCatalogList"></div>
+<button class="btn btn-secondary" id="addProduct" style="width:100%">+ Добавить товар</button>
+<div id="productForm" style="display:none;margin-top:16px;padding:16px;background:var(--bg);border-radius:var(--br)">
+<div class="admin-field">
+<label>Название</label>
+<input type="text" id="prodName">
+</div>
+<div class="admin-field">
+<label>Цена</label>
+<input type="text" id="prodPrice" placeholder="от 3 760 ₽">
+</div>
+<div class="admin-field">
+<label>Эмодзи/иконка</label>
+<input type="text" id="prodEmoji" placeholder="🌹" maxlength="2">
+</div>
+<div class="admin-field">
+<label>Бейдж (необязательно)</label>
+<input type="text" id="prodBadge" placeholder="Хит, Новинка и т.д.">
+</div>
+<div style="display:flex;gap:8px">
+<button class="btn btn-primary" id="saveProduct" style="flex:1">Сохранить</button>
+<button class="btn btn-secondary" id="cancelProduct" style="flex:1">Отмена</button>
+</div>
+</div>
+</div>
+<div class="admin-section" id="tab-orders">
+<h4 style="margin-bottom:16px">Заявки клиентов</h4>
+<div class="admin-orders" id="adminOrdersList"></div>
+<button class="btn btn-danger" id="clearOrders" style="width:100%;margin-top:16px">Очистить все заявки</button>
+</div>
+<div class="admin-section" id="tab-backup">
+<h4 style="margin-bottom:16px">Резервная копия</h4>
+<p style="font-size:14px;color:var(--mut);margin-bottom:16px">Скопируйте данные или восстановите из ранее сохранённой копии.</p>
+<textarea class="admin-field" id="backupData" style="width:100%;min-height:200px;font-family:monospace;font-size:12px" placeholder="JSON данные..."></textarea>
+<div style="display:flex;gap:8px;margin-bottom:16px">
+<button class="btn btn-secondary" id="exportBackup" style="flex:1">📋 Скопировать</button>
+<button class="btn btn-primary" id="importBackup" style="flex:1">📥 Применить</button>
+</div>
+<button class="btn btn-danger" id="resetData" style="width:100%">🔄 Сбросить к демо-данным</button>
+</div>
+<button class="btn btn-secondary" id="adminLogout" style="width:100%;margin-top:24px">Выйти из админки</button>
+</div>
+</div>
+</div>
+
+<script>
+// Data store
+const defaultData={
+title:'до глубокой ночи',
+desc:'Единственный цветочный салон в Мирном, который работает до 01:00. Нестандартные букеты, быстрая доставка, свежие цветы каждый день.',
+phone:'+7 (903) 223-10-05',
+address:'п.г.т. Мирный, ул. Академика Северина, 7/1',
+hours:'Ежедневно до 01:00 ночи',
+products:[
+{name:'Роскошная классика',price:'от 3 760 ₽',emoji:'🌹',badge:'Хит'},
+{name:'Сиреневый закат',price:'от 4 500 ₽',emoji:'🌸',badge:'Новинка'},
+{name:'Летний восторг',price:'от 6 000 ₽',emoji:'🌼',badge:''},
+{name:'Малиновый десерт',price:'от 4 500 ₽',emoji:'💐',badge:''},
+{name:'Ароматная композиция',price:'от 2 500 ₽',emoji:'🌷',badge:''},
+{name:'Комплимент в сумочке',price:'от 1 800 ₽',emoji:'🎁',badge:''}
+],
+orders:[]};
+let data=JSON.parse(JSON.stringify(defaultData));
+const LS='lavanda-data-v1';
+function loadData(){try{const raw=localStorage.getItem(LS);if(raw){const d=JSON.parse(raw);if(d&&d.products)data=d}}catch(e){}}
+function saveData(){try{localStorage.setItem(LS,JSON.stringify(data));return true}catch(e){alert('Ошибка сохранения');return false}}
+loadData();
+
+// Render catalog
+function renderCatalog(){
+const grid=document.getElementById('catalogGrid');
+const select=document.getElementById('product');
+grid.innerHTML=data.products.map((p,i)=>`
+<div class="card product fade-in visible">
+<div class="product-img">${p.emoji}${p.badge?`<span class="product-badge">${p.badge}</span>`:''}</div>
+<div class="product-info">
+<div class="product-name">${p.name}</div>
+<div class="product-price">${p.price}</div>
+<button class="product-btn" onclick="openOrder('${p.name}')">Заказать</button>
+</div>
+</div>`).join('');
+select.innerHTML='<option value="">Выберите из каталога</option>'+data.products.map(p=>`<option>${p.name}</option>`).join('');
+}
+renderCatalog();
+
+// Update content
+function updateContent(){
+document.querySelector('.hero-content h1 span').textContent=data.title;
+document.querySelector('.hero-content p').textContent=data.desc;
+document.querySelectorAll('.phone').forEach(el=>{el.textContent=data.phone;el.href='tel:'+data.phone.replace(/\D/g,'')});
+document.getElementById('contactPhone').textContent=data.phone;
+document.getElementById('contactPhone').href='tel:'+data.phone.replace(/\D/g,'');
+document.getElementById('contactAddress').textContent=data.address;
+document.getElementById('contactHours').textContent=data.hours;
+}
+updateContent();
+
+// Mobile menu
+const burgerBtn=document.getElementById('burgerBtn');
+const mobileMenu=document.getElementById('mobileMenu');
+const closeMenu=document.getElementById('closeMenu');
+burgerBtn.addEventListener('click',()=>mobileMenu.classList.add('open'));
+closeMenu.addEventListener('click',()=>mobileMenu.classList.remove('open'));
+mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mobileMenu.classList.remove('open')));
+
+// Style switcher
+const styleToggle=document.getElementById('styleToggle');
+const stylePanel=document.getElementById('stylePanel');
+const html=document.documentElement;
+styleToggle.addEventListener('click',()=>stylePanel.classList.toggle('open'));
+document.addEventListener('click',(e)=>{
+if(!stylePanel.contains(e.target)&&!styleToggle.contains(e.target)){
+stylePanel.classList.remove('open');
+}
+});
+document.querySelectorAll('.palette-option').forEach(option=>{
+option.addEventListener('click',()=>{
+document.querySelectorAll('.palette-option').forEach(o=>o.classList.remove('active'));
+option.classList.add('active');
+html.setAttribute('data-palette',option.dataset.palette);
+localStorage.setItem('lavanda-palette',option.dataset.palette);
+});
+});
+document.querySelectorAll('.style-option').forEach(option=>{
+option.addEventListener('click',()=>{
+document.querySelectorAll('.style-option').forEach(o=>o.classList.remove('active'));
+option.classList.add('active');
+html.setAttribute('data-style',option.dataset.style);
+localStorage.setItem('lavanda-style',option.dataset.style);
+});
+});
+const savedPalette=localStorage.getItem('lavanda-palette');
+const savedStyle=localStorage.getItem('lavanda-style');
+if(savedPalette){
+html.setAttribute('data-palette',savedPalette);
+document.querySelectorAll('.palette-option').forEach(o=>o.classList.toggle('active',o.dataset.palette===savedPalette));
+}
+if(savedStyle){
+html.setAttribute('data-style',savedStyle);
+document.querySelectorAll('.style-option').forEach(o=>o.classList.toggle('active',o.dataset.style===savedStyle));
+}
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+anchor.addEventListener('click',function(e){
+const href=this.getAttribute('href');
+if(href==='#admin'){
+e.preventDefault();
+openAdmin();
+return;
+}
+e.preventDefault();
+const target=document.querySelector(href);
+if(target)target.scrollIntoView({behavior:'smooth',block:'start'});
+});
+});
+
+// Form
+function openOrder(productName){
+document.getElementById('product').value=productName;
+document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+setTimeout(()=>document.getElementById('name').focus(),500);
+}
+const orderForm=document.getElementById('orderForm');
+orderForm.addEventListener('submit',function(e){
+e.preventDefault();
+const name=document.getElementById('name').value;
+const phone=document.getElementById('phone').value;
+const product=document.getElementById('product').value;
+const message=document.getElementById('message').value;
+const order={name,phone,product,message,date:new Date().toLocaleString('ru-RU')};
+data.orders.unshift(order);
+saveData();
+alert('Спасибо! Мы перезвоним вам в ближайшее время.');
+orderForm.reset();
+});
+
+// Phone mask
+const phoneInput=document.getElementById('phone');
+phoneInput.addEventListener('input',function(e){
+let value=e.target.value.replace(/\D/g,'');
+if(value.startsWith('7')||value.startsWith('8'))value=value.substring(1);
+let formatted='+7';
+if(value.length>0)formatted+=' ('+value.substring(0,3);
+if(value.length>=3)formatted+=') '+value.substring(3,6);
+if(value.length>=6)formatted+='-'+value.substring(6,8);
+if(value.length>=8)formatted+='-'+value.substring(8,10);
+e.target.value=formatted;
+});
+
+// Fade-in animation
+const observer=new IntersectionObserver((entries)=>{
+entries.forEach(entry=>{if(entry.isIntersecting)entry.target.classList.add('visible')});
+},{threshold:0.1});
+document.querySelectorAll('.fade-in').forEach(el=>observer.observe(el));
+
+// Admin
+const ADMIN_PASS='lavanda2026';
+const adminModal=document.getElementById('adminModal');
+const adminLogin=document.getElementById('adminLogin');
+const adminPanel=document.getElementById('adminPanel');
+const adminClose=document.getElementById('adminClose');
+const adminLink=document.getElementById('adminLink');
+
+function openAdmin(){
+adminModal.classList.add('open');
+adminLogin.style.display='block';
+adminPanel.style.display='none';
+document.getElementById('adminPass').value='';
+}
+function closeAdmin(){adminModal.classList.remove('open')}
+
+adminLink.addEventListener('click',(e)=>{e.preventDefault();openAdmin()});
+adminClose.addEventListener('click',closeAdmin);
+adminModal.addEventListener('click',(e)=>{if(e.target===adminModal)closeAdmin()});
+
+document.getElementById('adminLoginBtn').addEventListener('click',()=>{
+if(document.getElementById('adminPass').value===ADMIN_PASS){
+adminLogin.style.display='none';
+adminPanel.style.display='block';
+loadAdminData();
+}else{
+alert('Неверный пароль');
+}
+});
+document.getElementById('adminLogout').addEventListener('click',closeAdmin);
+
+// Admin tabs
+document.querySelectorAll('.admin-tab').forEach(tab=>{
+tab.addEventListener('click',()=>{
+document.querySelectorAll('.admin-tab').forEach(t=>t.classList.remove('active'));
+document.querySelectorAll('.admin-section').forEach(s=>s.classList.remove('active'));
+tab.classList.add('active');
+document.getElementById('tab-'+tab.dataset.tab).classList.add('active');
+if(tab.dataset.tab==='catalog')renderAdminCatalog();
+if(tab.dataset.tab==='orders')renderAdminOrders();
+if(tab.dataset.tab==='backup')document.getElementById('backupData').value=JSON.stringify(data,null,2);
+});
+});
+
+function loadAdminData(){
+document.getElementById('adminTitle').value=data.title;
+document.getElementById('adminDesc').value=data.desc;
+document.getElementById('adminPhone').value=data.phone;
+document.getElementById('adminAddress').value=data.address;
+document.getElementById('adminHours').value=data.hours;
+}
+
+document.getElementById('saveContent').addEventListener('click',()=>{
+data.title=document.getElementById('adminTitle').value;
+data.desc=document.getElementById('adminDesc').value;
+data.phone=document.getElementById('adminPhone').value;
+data.address=document.getElementById('adminAddress').value;
+data.hours=document.getElementById('adminHours').value;
+if(saveData()){updateContent();alert('Контент сохранён ✓')}
+});
+
+let editingProduct=-1;
+function renderAdminCatalog(){
+const list=document.getElementById('adminCatalogList');
+list.innerHTML=data.products.map((p,i)=>`
+<div class="admin-item">
+<div class="admin-item-icon">${p.emoji}</div>
+<div class="admin-item-info">
+<div class="admin-item-name">${p.name}${p.badge?' <span style="background:var(--acc);color:var(--onacc);padding:2px 8px;border-radius:999px;font-size:10px;margin-left:8px">'+p.badge+'</span>':''}</div>
+<div class="admin-item-price">${p.price}</div>
+</div>
+<div class="admin-item-actions">
+<button class="admin-item-btn" onclick="editProduct(${i})" title="Редактировать">✏️</button>
+<button class="admin-item-btn delete" onclick="deleteProduct(${i})" title="Удалить">🗑️</button>
+</div>
+</div>`).join('');
+}
+window.editProduct=function(i){
+editingProduct=i;
+const p=data.products[i];
+document.getElementById('prodName').value=p.name;
+document.getElementById('prodPrice').value=p.price;
+document.getElementById('prodEmoji').value=p.emoji;
+document.getElementById('prodBadge').value=p.badge||'';
+document.getElementById('productForm').style.display='block';
+};
+window.deleteProduct=function(i){
+if(confirm('Удалить "'+data.products[i].name+'"?')){
+data.products.splice(i,1);
+saveData();
+renderCatalog();
+renderAdminCatalog();
+}
+};
+document.getElementById('addProduct').addEventListener('click',()=>{
+editingProduct=-1;
+document.getElementById('prodName').value='';
+document.getElementById('prodPrice').value='';
+document.getElementById('prodEmoji').value='🌸';
+document.getElementById('prodBadge').value='';
+document.getElementById('productForm').style.display='block';
+});
+document.getElementById('cancelProduct').addEventListener('click',()=>{
+document.getElementById('productForm').style.display='none';
+});
+document.getElementById('saveProduct').addEventListener('click',()=>{
+const name=document.getElementById('prodName').value.trim();
+const price=document.getElementById('prodPrice').value.trim();
+const emoji=document.getElementById('prodEmoji').value.trim()||'🌸';
+const badge=document.getElementById('prodBadge').value.trim();
+if(!name||!price){alert('Заполните название и цену');return}
+const product={name,price,emoji,badge};
+if(editingProduct>=0)data.products[editingProduct]=product;
+else data.products.push(product);
+saveData();
+renderCatalog();
+renderAdminCatalog();
+document.getElementById('productForm').style.display='none';
+});
+
+function renderAdminOrders(){
+const list=document.getElementById('adminOrdersList');
+if(data.orders.length===0){
+list.innerHTML='<div class="admin-empty">Пока нет заявок</div>';
+return;
+}
+list.innerHTML=data.orders.map((o,i)=>`
+<div class="admin-order">
+<div class="admin-order-header">
+<div class="admin-order-name">${o.name}</div>
+<div class="admin-order-date">${o.date}</div>
+</div>
+<div class="admin-order-body">
+<strong>Телефон:</strong> ${o.phone}<br>
+<strong>Товар:</strong> ${o.product||'Не выбран'}<br>
+<strong>Комментарий:</strong> ${o.message||'—'}
+</div>
+<button class="admin-item-btn delete" onclick="deleteOrder(${i})" title="Удалить" style="margin-top:8px">🗑️</button>
+</div>`).join('');
+}
+window.deleteOrder=function(i){
+data.orders.splice(i,1);
+saveData();
+renderAdminOrders();
+};
+document.getElementById('clearOrders').addEventListener('click',()=>{
+if(confirm('Удалить все заявки?')){
+data.orders=[];
+saveData();
+renderAdminOrders();
+}
+});
+
+document.getElementById('exportBackup').addEventListener('click',()=>{
+const ta=document.getElementById('backupData');
+ta.value=JSON.stringify(data,null,2);
+ta.select();
+document.execCommand('copy');
+alert('Данные скопированы ✓');
+});
+document.getElementById('importBackup').addEventListener('click',()=>{
+try{
+const d=JSON.parse(document.getElementById('backupData').value);
+if(d&&d.products){
+data=d;
+saveData();
+renderCatalog();
+updateContent();
+loadAdminData();
+alert('Данные восстановлены ✓');
+}else{alert('Неверный формат')}
+}catch(e){alert('Ошибка: '+e.message)}
+});
+document.getElementById('resetData').addEventListener('click',()=>{
+if(confirm('Сбросить все данные к демо?')){
+data=JSON.parse(JSON.stringify(defaultData));
+saveData();
+renderCatalog();
+updateContent();
+loadAdminData();
+alert('Данные сброшены ✓');
+}
+});
+</script>
+</body>
+</html>
